@@ -1,6 +1,8 @@
 # 金仓数据库（KingbaseES）产品手册与迁移实践
 
-金仓数据库管理系统（KingbaseES，简称 KES）是关系型数据库管理系统。这里收录了 22 份 PDF 手册和 219 篇技术文章，涵盖安装部署、Oracle 和 MySQL 迁移、应用开发、性能调优、数据安全与高可用。
+金仓数据库管理系统（KingbaseES，简称 KES）是关系型数据库管理系统。下方专题收录了 22 份 PDF 手册和 219 篇技术文章，涵盖安装部署、Oracle 和 MySQL 迁移、应用开发、性能调优、数据安全与高可用。
+
+**[2026 年 12 月金仓数据库文章归档](./articles/2026-12/README.md)** · 共 67,746 条发布记录，按日期、产品和语言分组，更新至 12 月 30 日 17:45（北京时间）。
 
 [快速上手](./docs/01_快速入门/KingbaseES数据库快速上手.pdf) · [安装指南](./docs/02_安装与升级/KingbaseES数据库安装指南.pdf) · [V9 版本说明](./docs/11_版本说明/金仓数据库管理系统KingbaseES_V9版本说明书.pdf) · [在线文档](https://help.kingbase.com.cn/) · [金仓社区](https://bbs.kingbase.com.cn/)
 
