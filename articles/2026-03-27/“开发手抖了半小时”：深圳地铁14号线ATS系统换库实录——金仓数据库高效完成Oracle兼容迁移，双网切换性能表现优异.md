@@ -1,3 +1,6 @@
+# 金仓数据库：深圳地铁 ATS 系统的 Oracle SQL 适配
+
+开发侧可优先回放进路冲突检测等关键查询，对照迁移前后的返回记录、执行顺序和耗时。
 
 ---
 
@@ -142,3 +145,5 @@ ALTER DATABASE ats_db SET datestyle = 'ISO, YMD';
 - [拾光速递](https://www.kingbase.com.cn/community.html)：每月社区精选，汇总热门活动、精华文章、热门问答等核心内容，助您一键掌握最新动态与技术热点。
 
 欢迎访问以上资源，开启您的金仓数据库之旅！
+
+[返回金仓数据库文档目录](../../README.md) · [KingbaseES SQL 调优指南（PDF）](../../docs/06_性能/KingbaseES数据库SQL调优指南.pdf)

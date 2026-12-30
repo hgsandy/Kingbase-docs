@@ -1,3 +1,6 @@
+# 金仓数据库：高校教务系统的 MySQL 代码兼容验证
+
+用选课、成绩录入和课表查询回放原有 SQL，检查业务结果是否一致，并记录确需调整的语句。
 
 上周三下午四点，测试环境突然告警——新部署的教务系统无法连接数据库，日志中清晰显示：`ERROR 1045 (28000): Access denied for user 'app'@'%' using password: YES`。我放下保温杯，手心微汗：这并非开发联调阶段的常规问题，而是客户刚签署信创替代合作协议、下周即需向省教育厅提交“一网通办”平台国产化实施进展的关键节点。
 
@@ -83,3 +86,5 @@ CREATE INDEX idx_gpa_year_func ON student_gpa_history ((EXTRACT(YEAR FROM gpa_da
 - [拾光速递](https://www.kingbase.com.cn/community.html)：每月社区精选，汇总热门活动、精华文章、热门问答等核心内容，助您一键掌握最新动态与技术热点。
 
 欢迎访问以上资源，开启您的金仓数据库之旅！
+
+[返回金仓数据库文档目录](../../README.md) · [KingbaseES 数据迁移指南（PDF）](../../docs/04_数据迁移/KingbaseES数据迁移指南.pdf)

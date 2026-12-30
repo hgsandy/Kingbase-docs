@@ -1,3 +1,6 @@
+# 金仓数据库：MySQL 权限脚本迁移与连接失败排查
+
+应用报访问被拒绝时，先确认实际登录身份和目标对象，再对照原库逐项检查授权。
 
 ---
 
@@ -130,3 +133,5 @@ cursor.execute(f"GRANT {priv} ON TABLE {schema}.{table} TO {user}")
 - [拾光速递](https://www.kingbase.com.cn/community.html)：每月社区精选，汇总热门活动、精华文章、热门问答等核心内容，助您一键掌握最新动态与技术热点。
 
 欢迎访问以上资源，开启您的金仓数据库之旅！
+
+[返回金仓数据库文档目录](../../README.md) · [KingbaseES 安全指南（PDF）](../../docs/07_安全/KingbaseES数据库安全指南.pdf)

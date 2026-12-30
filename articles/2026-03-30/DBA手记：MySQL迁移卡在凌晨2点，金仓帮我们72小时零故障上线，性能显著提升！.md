@@ -1,3 +1,6 @@
+# 金仓数据库：MySQL 迁移中的 IFNULL 函数报错排查
+
+遇到函数无法识别时，先核对实际连接的数据库及兼容模式，再用空值和非空值样本检查返回结果。
 
 凌晨两点，机房空调嗡嗡作响，我盯着监控大屏上那条刺眼的红色SQL报错——`ERROR 1105 (HY000): Unknown function 'IFNULL' in context`。这是第17次在测试环境执行原MySQL应用的批量导入脚本失败。不是语法错，不是权限错，是函数语义“差一口气”：我们的核心报表系统重度依赖MySQL的`IFNULL()`、`REPLACE()`、`INSERT ON DUPLICATE KEY UPDATE`，而部分国产数据库在解析执行时存在行为差异，导致基础数据校验无法通过。
 
@@ -99,3 +102,5 @@ ON DUPLICATE KEY UPDATE action = VALUES(action), created_at = NOW();
 - [拾光速递](https://www.kingbase.com.cn/community.html)：每月社区精选，汇总热门活动、精华文章、热门问答等核心内容，助您一键掌握最新动态与技术热点。
 
 欢迎访问以上资源，开启您的金仓数据库之旅！
+
+[返回金仓数据库文档目录](../../README.md) · [KingbaseES 常见问题手册（PDF）](../../docs/10_FAQ/KingbaseES常见问题手册.pdf)
